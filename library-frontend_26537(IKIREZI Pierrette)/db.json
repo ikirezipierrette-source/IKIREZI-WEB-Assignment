@@ -1,0 +1,6 @@
+{
+  "offices": [
+    { "id": "1", "officeNumber": "304", "name": "Wild Run" },
+    { "id": "2", "officeNumber": "305", "name": "Lion" }
+  ]
+}
